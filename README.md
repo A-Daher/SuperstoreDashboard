@@ -9,7 +9,7 @@
 
 ## 🚀 Description
 
-Bienvenue dans l'** Analyse commerciale Superstore ** !
+Bienvenue dans ** L'analyse commerciale Superstore ** !
 
 Un tableau de bord interactif pour **analyser rapidement les ventes, profits et performances produits** d’un magasin type “Superstore”.  
 Visualisez vos KPI, Top 10 des produits, évolution du chiffre d’affaires par catégorie, et l’impact des réductions sur la rentabilité.
